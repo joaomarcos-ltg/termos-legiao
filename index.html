@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Central Jurídica, LGPD e Termos | Legião Técnica Group</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col justify-between selection:bg-amber-500 selection:text-slate-950">
+
+  <!-- Faixa Superior -->
+  <div class="bg-amber-500/10 border-b border-amber-500/20 text-amber-400 text-xs py-2 px-4 text-center font-medium">
+    <i class="fa-solid fa-shield-halved mr-1.5"></i>
+    <span>Transparência, Conformidade LGPD & Segurança Institucional | Legião Técnica Group</span>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="border-b border-slate-800 bg-slate-900/70 backdrop-blur-md sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-4 py-3.5 flex items-center justify-between">
+      <a href="https://www.legiaotecnica.com.br" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center border border-amber-500/20 group-hover:border-amber-500/40 transition">
+          <i class="fa-solid fa-scale-balanced text-lg"></i>
+        </div>
+        <div>
+          <span class="text-base font-bold text-white tracking-wide block leading-tight">Legião Técnica</span>
+          <span class="text-[11px] text-amber-400 font-semibold uppercase tracking-wider">Governança & LGPD</span>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-2">
+        <a href="https://www.legiaotecnica.com.br"
+          class="text-xs text-slate-300 hover:text-white font-medium transition flex items-center gap-1.5 border border-slate-800 hover:border-slate-700 bg-slate-900 px-3 py-1.5 rounded-xl">
+          <i class="fa-solid fa-house text-amber-400"></i>
+          <span>Portal Principal</span>
+        </a>
+        <a href="https://apps.legiaotecnica.com.br"
+          class="text-xs text-slate-300 hover:text-white font-medium transition flex items-center gap-1.5 border border-slate-800 hover:border-slate-700 bg-slate-900 px-3 py-1.5 rounded-xl">
+          <i class="fa-solid fa-grid-2 text-amber-400"></i>
+          <span>Mini Apps</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal -->
+  <main class="max-w-4xl mx-auto px-4 py-10 flex-1 w-full space-y-8">
+
+    <div class="text-center max-w-2xl mx-auto">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20 mb-3">
+        <i class="fa-solid fa-file-contract"></i>
+        Documentação Legal & Conformidade
+      </span>
+      <h1 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight mb-2">
+        Políticas, Termos & <span class="text-amber-400">LGPD</span>
+      </h1>
+      <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+        Diretrizes oficiais de privacidade, proteção de dados pessoais, uso de cookies e condições de utilização dos portais e ferramentas da Legião Técnica Group.
+      </p>
+    </div>
+
+    <!-- Navegação por Abas -->
+    <div class="flex flex-wrap items-center justify-center gap-2 bg-slate-900/80 border border-slate-800 p-2 rounded-2xl">
+      <button onclick="selecionarAba('lgpd')" id="btn-lgpd"
+        class="tab-btn px-4 py-2 rounded-xl text-xs font-bold transition bg-amber-500 text-slate-950">
+        <i class="fa-solid fa-user-shield mr-1.5"></i>LGPD
+      </button>
+      <button onclick="selecionarAba('termos')" id="btn-termos"
+        class="tab-btn px-4 py-2 rounded-xl text-xs font-bold transition text-slate-300 hover:text-white hover:bg-slate-800">
+        <i class="fa-solid fa-file-signature mr-1.5"></i>Termos de Uso
+      </button>
+      <button onclick="selecionarAba('cookies')" id="btn-cookies"
+        class="tab-btn px-4 py-2 rounded-xl text-xs font-bold transition text-slate-300 hover:text-white hover:bg-slate-800">
+        <i class="fa-solid fa-cookie-bite mr-1.5"></i>Política de Cookies
+      </button>
+      <button onclick="selecionarAba('privacidade')" id="btn-privacidade"
+        class="tab-btn px-4 py-2 rounded-xl text-xs font-bold transition text-slate-300 hover:text-white hover:bg-slate-800">
+        <i class="fa-solid fa-lock mr-1.5"></i>Política de Privacidade
+      </button>
+    </div>
+
+    <!-- SEÇÃO 1: LGPD -->
+    <section id="sec-lgpd" class="tab-content bg-slate-900/80 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-5 text-sm text-slate-300 leading-relaxed shadow-xl">
+      <div class="border-b border-slate-800 pb-4">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Lei nº 13.709/2018</span>
+        <h2 class="text-xl sm:text-2xl font-bold text-white mt-1">LGPD – Lei Geral de Proteção de Dados</h2>
+      </div>
+      <p>
+        A <strong>LEGIÃO TÉCNICA GROUP</strong> está comprometida com a proteção dos dados pessoais dos seus clientes, parceiros e usuários, em conformidade com a Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018).
+      </p>
+      <div class="space-y-4">
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">Compromisso com a Privacidade</h3>
+          <p>Respeitamos a sua privacidade e garantimos a segurança das informações fornecidas em nosso site e canais de atendimento. Coletamos dados pessoais (como nome, telefone, e-mail e localização) apenas quando fornecidos voluntariamente por você, com a finalidade exclusiva de realizar orçamentos, agendamentos e prestação de serviços técnicos.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">Compartilhamento Consciente de Dados</h3>
+          <p>Para a execução dos serviços de manutenção em Elétrica, Eletrônica e Informática, a Legião Técnica Group poderá compartilhar as informações estritamente necessárias (como endereço e contato) com o técnico parceiro especializado designado para o seu atendimento, garantindo que o parceiro também siga nossos padrões de confidencialidade.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">Transparência e Consentimento</h3>
+          <p>Garantimos total transparência sobre o uso dos seus dados. O fornecimento de informações em nossos formulários ou via WhatsApp implica o consentimento prévio para o atendimento solicitado, sendo direito do usuário revogar este consentimento a qualquer momento.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">Segurança das Informações</h3>
+          <p>Adotamos medidas de segurança técnicas e administrativas para proteger seus dados contra acessos não autorizados, vazamentos ou alterações. Suas informações são acessadas apenas por pessoal autorizado e parceiros diretamente envolvidos no seu atendimento.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">Direitos do Titular dos Dados</h3>
+          <p>Você pode, a qualquer momento, solicitar o acesso, a correção, a atualização ou a exclusão definitiva dos seus dados pessoais da nossa base de dados.</p>
+        </div>
+        <div class="bg-slate-950/70 border border-slate-800 rounded-xl p-4">
+          <h3 class="text-sm font-bold text-amber-400 mb-1">Contato para Assuntos de Privacidade (Encarregado / DPO)</h3>
+          <p class="text-xs text-slate-300">
+            Caso tenha dúvidas sobre esta política ou queira exercer seus direitos previstos na LGPD, entre em contato diretamente pelo e-mail
+            <a href="mailto:joaomarcos@legiaotecnica.com.br" class="text-amber-400 underline">joaomarcos@legiaotecnica.com.br</a>
+            ou pelo WhatsApp <a href="https://api.whatsapp.com/send?phone=5514996481365" target="_blank" class="text-amber-400 underline">(14) 99648-1365</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2: TERMOS DE USO -->
+    <section id="sec-termos" class="tab-content hidden bg-slate-900/80 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-5 text-sm text-slate-300 leading-relaxed shadow-xl">
+      <div class="border-b border-slate-800 pb-4">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Condições Gerais</span>
+        <h2 class="text-xl sm:text-2xl font-bold text-white mt-1">Termos de Uso</h2>
+      </div>
+      <p>
+        Ao acessar o site e os aplicativos web da <strong>LEGIÃO TÉCNICA GROUP</strong>, você concorda em cumprir estes termos de uso, bem como todas as leis e regulamentos aplicáveis. Caso não concorde com qualquer um destes termos, orientamos que não utilize este portal.
+      </p>
+      <div class="space-y-4">
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">1. Natureza dos Serviços</h3>
+          <p>A Legião Técnica Group atua como um hub institucional e canal de conexão, apresentando e intermediando o contato entre clientes e uma rede de técnicos parceiros seniores independentes, especializados nas áreas de manutenção e soluções em Elétrica, Eletrônica e Informática, além do desenvolvimento de Soluções Web Sob Demanda.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">2. Solicitação de Orçamentos e Serviços</h3>
+          <p>Ao solicitar um atendimento ou orçamento através dos nossos botões de contato ou formulários, o usuário concorda em fornecer informações verídicas sobre a necessidade do serviço e seus dados de contato. O orçamento, condições de pagamento, prazos e execução técnica serão alinhados e validados diretamente com o técnico responsável designado para o atendimento.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">3. Uso das Calculadoras e Mini-Aplicativos Técnicos</h3>
+          <p>As calculadoras, simuladores e utilitários disponibilizados gratuitamente na Central de Mini Apps possuem caráter informativo, educacional e de apoio preliminar. Os resultados gerados não substituem projetos executivos, vistorias presenciais ou Anotação de Responsabilidade Técnica (ART) emitida para cada instalação específica.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">4. Propriedade Intelectual</h3>
+          <p>Todo o conteúdo, marcas, logotipos, layouts, códigos-fonte e materiais apresentados neste ecossistema são de propriedade exclusiva da Legião Técnica Group ou licenciados para seu uso. É proibida a reprodução, cópia ou modificação sem autorização prévia por escrito.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">5. Limitação de Responsabilidade</h3>
+          <p>A Legião Técnica Group zela pela excelência técnica dos parceiros cadastrados em sua rede. Contudo, as garantias específicas de peças, componentes substituídos e laudos técnicos específicos são regidas pela ordem de serviço emitida pelo profissional ou empresa parceira executora do trabalho.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">6. Links de Terceiros e Conteúdo Externo</h3>
+          <p>Nosso site pode conter links para serviços externos (como WhatsApp, Planilhas Google ou plataformas de mapas). Não nos responsabilizamos pelas políticas de privacidade ou conteúdos praticados por essas ferramentas de terceiros.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">7. Alterações e Foro Aplicável</h3>
+          <p>A Legião Técnica Group reserva-se o direito de atualizar estes termos a qualquer momento, sem aviso prévio. Estes termos são regidos pelas leis da República Federativa do Brasil, ficando eleito o foro da comarca de Guaiçara/Lins-SP para dirimir eventuais dúvidas ou controvérsias.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: POLÍTICA DE COOKIES -->
+    <section id="sec-cookies" class="tab-content hidden bg-slate-900/80 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-5 text-sm text-slate-300 leading-relaxed shadow-xl">
+      <div class="border-b border-slate-800 pb-4">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Navegação & Desempenho</span>
+        <h2 class="text-xl sm:text-2xl font-bold text-white mt-1">Política de Cookies</h2>
+      </div>
+      <p>
+        Esta Política de Cookies explica como a <strong>LEGIÃO TÉCNICA GROUP</strong> utiliza cookies e tecnologias semelhantes em nosso site para garantir uma navegação segura, eficiente e personalizada.
+      </p>
+      <div class="space-y-4">
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">1. O que são Cookies?</h3>
+          <p>Cookies são pequenos arquivos de texto salvos no seu navegador ou dispositivo quando você visita um site. Eles servem para fazer o site funcionar corretamente, memorizar suas preferências e melhorar a sua experiência de navegação.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">2. Como Utilizamos os Cookies?</h3>
+          <ul class="list-disc pl-5 space-y-2 mt-2">
+            <li><strong>Cookies Essenciais (Necessários):</strong> São fundamentais para a navegação, segurança e entrega rápida das páginas em nossa infraestrutura em nuvem (Vercel). Sem eles, o site não funciona adequadamente.</li>
+            <li><strong>Cookies de Desempenho e Estatísticas:</strong> Ajudam-nos a entender como os visitantes interagem com nossas páginas (como contagem de acessos e ferramentas mais utilizadas), de forma totalmente anônima, permitindo aprimorar constantemente nossos serviços.</li>
+          </ul>
+          <p class="mt-3 text-xs text-amber-300 bg-amber-500/10 border border-amber-500/20 rounded-xl p-3">
+            <strong>Nota:</strong> Não utilizamos cookies para venda de dados pessoais ou exibição de anúncios invasivos de terceiros.
+          </p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">3. Links de Terceiros e Redes Sociais</h3>
+          <p>Ao clicar em botões de interação externa (como o direcionamento para o nosso WhatsApp ou redes sociais), essas plataformas parceiras podem aplicar seus próprios cookies, regidos por suas respectivas políticas de privacidade.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">4. Como Gerenciar ou Desativar os Cookies?</h3>
+          <p>Você pode, a qualquer momento, alterar as configurações do seu navegador (Chrome, Firefox, Edge ou Safari) para bloquear ou ser notificado sobre o envio de cookies. Note que a desativação de cookies essenciais pode afetar o funcionamento correto de algumas áreas do site.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4: POLÍTICA DE PRIVACIDADE -->
+    <section id="sec-privacidade" class="tab-content hidden bg-slate-900/80 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-5 text-sm text-slate-300 leading-relaxed shadow-xl">
+      <div class="border-b border-slate-800 pb-4">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Sigilo & Segurança</span>
+        <h2 class="text-xl sm:text-2xl font-bold text-white mt-1">Política de Privacidade</h2>
+      </div>
+      <p>
+        A sua privacidade é prioridade para a <strong>LEGIÃO TÉCNICA GROUP</strong>. É nossa política respeitar o seu sigilo em relação a qualquer informação pessoal coletada em nosso site e demais canais de atendimento que operamos.
+      </p>
+      <div class="space-y-4">
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">1. Coleta e Uso das Informações</h3>
+          <p>Solicitamos informações pessoais (como nome, telefone e localização) exclusivamente quando necessário para prestar um atendimento, elaborar orçamentos ou direcionar você ao técnico parceiro especializado responsável pelo serviço nas áreas de Elétrica, Eletrônica e Informática. Essa coleta ocorre de forma consciente e transparente.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">2. Retenção e Compartilhamento de Dados</h3>
+          <p>Apenas retemos as informações pelo tempo estritamente necessário para prestar o serviço solicitado. Não compartilhamos informações de identificação pessoal publicamente ou com terceiros não envolvidos na operação, exceto com os técnicos parceiros responsáveis pelo seu atendimento ou quando exigido por lei.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">3. Segurança no Armazenamento</h3>
+          <p>Adotamos boas práticas e medidas de segurança comercialmente aceitáveis para proteger seus dados contra perda, roubo, acesso não autorizado, alteração ou divulgação.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">4. Links para Sites de Terceiros</h3>
+          <p>Nosso site possui conexões diretas para ferramentas externas (como o WhatsApp). Esteja ciente de que não temos controle sobre as políticas de privacidade praticadas por essas plataformas externas após o redirecionamento.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">5. Compromisso do Usuário</h3>
+          <p>Ao utilizar nosso site, o usuário se compromete a fazer uso adequado dos conteúdos e canais fornecidos, abstendo-se de praticar atividades ilícitas, disseminar conteúdos maliciosos ou tentar causar danos aos sistemas de informação e comunicação da Legião Técnica Group e de seus parceiros.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-white mb-1">6. Seus Direitos e Contato</h3>
+          <p>Você é livre para recusar a prestação de informações pessoais, ciente de que isso pode inviabilizar a elaboração de orçamentos técnicos específicos. Para dúvidas sobre o tratamento de seus dados, entre em contato pelo e-mail <a href="mailto:joaomarcos@legiaotecnica.com.br" class="text-amber-400 underline">joaomarcos@legiaotecnica.com.br</a>.</p>
+        </div>
+        <p class="text-xs text-slate-400 pt-2 border-t border-slate-800">
+          Esta política é efetiva a partir de Agosto de 2026.<br>
+          <strong class="text-slate-200">Cordialmente, Eng. João Marcos</strong> — Gestão e Infraestrutura - Legião Técnica Group
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="border-t border-slate-800 bg-slate-950 pt-8 pb-6 text-xs text-slate-400">
+    <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-slate-500">
+      <p>Legião Técnica Group © Direitos Reservados • Base em Guaiçara-SP</p>
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <a href="#lgpd" onclick="selecionarAba('lgpd')" class="hover:text-amber-400 transition">LGPD</a>
+        <span>•</span>
+        <a href="#termos" onclick="selecionarAba('termos')" class="hover:text-amber-400 transition">Termos de Uso</a>
+        <span>•</span>
+        <a href="#cookies" onclick="selecionarAba('cookies')" class="hover:text-amber-400 transition">Política de Cookies</a>
+        <span>•</span>
+        <a href="#privacidade" onclick="selecionarAba('privacidade')" class="hover:text-amber-400 transition">Política de Privacidade</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function selecionarAba(aba) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('bg-amber-500', 'text-slate-950');
+        btn.classList.add('text-slate-300', 'hover:text-white', 'hover:bg-slate-800');
+      });
+
+      const sec = document.getElementById('sec-' + aba);
+      const btn = document.getElementById('btn-' + aba);
+      if (sec && btn) {
+        sec.classList.remove('hidden');
+        btn.classList.remove('text-slate-300', 'hover:text-white', 'hover:bg-slate-800');
+        btn.classList.add('bg-amber-500', 'text-slate-950');
+        history.replaceState(null, null, '#' + aba);
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const hash = window.location.hash.replace('#', '');
+      if (['lgpd', 'termos', 'cookies', 'privacidade'].includes(hash)) {
+        selecionarAba(hash);
+      }
+    });
+  </script>
+</body>
+</html>
